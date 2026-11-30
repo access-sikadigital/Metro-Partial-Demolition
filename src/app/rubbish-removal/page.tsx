@@ -1,3 +1,4 @@
+import { ReviewPreview } from "@/components/site/ReviewPreview";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/site/JsonLd";
 import { faqJsonLd } from "@/components/site/FaqList";
@@ -21,6 +22,7 @@ export default function Page() {
     <>
       <JsonLd data={faqJsonLd(content.faqs.items)} />
       <RubbishRemovalPage content={content} />
+      <ReviewPreview service="rubbish-removal" />
     </>
   );
 }
