@@ -207,6 +207,7 @@ const REVIEW_FALLBACK: Partial<Record<ServiceSlug, ServiceSlug>> = {
   "partial-demolition": "house-demolition",
   "kitchen-demolition": "strip-out",
   "bathroom-demolition": "strip-out",
+  "tile-removal": "strip-out",
   "garage-shed-driveway-removal": "house-demolition",
 };
 

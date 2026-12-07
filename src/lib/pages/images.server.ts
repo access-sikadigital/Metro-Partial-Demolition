@@ -24,6 +24,8 @@ const FALLBACK: Record<string, string> = {
   "/images/hero/kitchen-demolition-mobile.jpg": "/images/hero/strip-out-mobile.jpg",
   "/images/hero/bathroom-demolition-desktop.jpg": "/images/hero/strip-out-desktop.jpg",
   "/images/hero/bathroom-demolition-mobile.jpg": "/images/hero/strip-out-mobile.jpg",
+  "/images/hero/tile-removal-desktop.jpg": "/images/hero/bathroom-demolition-desktop.jpg",
+  "/images/hero/tile-removal-mobile.jpg": "/images/hero/bathroom-demolition-mobile.jpg",
   "/images/hero/garage-shed-driveway-desktop.jpg": "/images/hero/house-demolition-desktop.jpg",
   "/images/hero/garage-shed-driveway-mobile.jpg": "/images/hero/house-demolition-mobile.jpg",
   // "The part nobody explains" photo pairs

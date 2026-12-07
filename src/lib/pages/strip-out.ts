@@ -3,7 +3,7 @@ import type { ServicePageContent } from "./types";
 /**
  * /strip-out, from the 03-Strip-Outs copy.
  *
- * Ad groups that land here: Strip Out, Tile Removal.
+ * Ad groups that land here: Strip Out (Tile Removal now has /tile-removal).
  * Preselected service: strip-out (DEFAULT_SERVICES in site-data.ts).
  */
 export const stripOut: ServicePageContent = {

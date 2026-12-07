@@ -112,7 +112,7 @@ Naming: `[SD] Search | <Theme> | <launch date>`, same as Demo Bros.
 
 | # | Campaign | Budget/day | Monthly | Ad groups → landing page |
 | --- | --- | --- | --- | --- |
-| C1 | `[SD] Search \| Partial & Strip Outs` | A$41 | A$1,250 | Partial Demolition → `/partial-demolition` · Extension Demolition → `/partial-demolition` · Strip Out → `/strip-out` · Tile Removal → `/strip-out` · Kitchen → `/kitchen-demolition` · Bathroom → `/bathroom-demolition` |
+| C1 | `[SD] Search \| Partial & Strip Outs` | A$41 | A$1,250 | Partial Demolition → `/partial-demolition` · Extension Demolition → `/partial-demolition` · Strip Out → `/strip-out` · Tile Removal → `/tile-removal` · Kitchen → `/kitchen-demolition` · Bathroom → `/bathroom-demolition` |
 | C2 | `[SD] Search \| Garage, Shed & Driveway` | A$12 | A$360 | Garage → `/garage-shed-driveway-removal` · Shed → same · Driveway → same |
 | C3 | `[SD] Search \| Rubbish Removal` | A$22 | A$670 | Rubbish Removal → `/rubbish-removal` |
 | C4 | `[SD] Search \| Brand` | A$1 | A$30 | Brand → `/partial-demolition` |

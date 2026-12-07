@@ -16,6 +16,7 @@ export type ServiceSlug =
   | "strip-out"
   | "kitchen-demolition"
   | "bathroom-demolition"
+  | "tile-removal"
   | "garage-shed-driveway-removal"
   | "rubbish-removal";
 
