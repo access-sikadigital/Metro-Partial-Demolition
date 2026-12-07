@@ -20,6 +20,7 @@ const MESSAGE_FOR: Record<string, string> = {
   "strip-out": THANK_YOU_COPY["strip-out"],
   "kitchen-demolition": THANK_YOU_COPY["strip-out"],
   "bathroom-demolition": THANK_YOU_COPY["strip-out"],
+  "tile-removal": THANK_YOU_COPY["strip-out"],
   "rubbish-removal": THANK_YOU_COPY["rubbish-removal"],
 };
 

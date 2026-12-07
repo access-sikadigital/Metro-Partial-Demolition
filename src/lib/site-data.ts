@@ -10,6 +10,7 @@ import { IS_PREVIEW, PREVIEW_PHONE } from "./preview";
 //   /strip-out                     → src/lib/pages/strip-out.ts
 //   /kitchen-demolition            → src/lib/pages/kitchen-bathroom.ts
 //   /bathroom-demolition           → src/lib/pages/kitchen-bathroom.ts
+//   /tile-removal                  → src/lib/pages/tile-removal.ts
 //   /garage-shed-driveway-removal  → src/lib/pages/garage-shed-driveway.ts
 //   /rubbish-removal               → src/lib/pages/rubbish-removal.ts
 //   /house-demolition              → src/lib/pages/house-demolition.ts (not in ads at launch)
@@ -102,6 +103,11 @@ export const FORM_COPY: Record<string, { heading: string; prompt: string }> = {
     prompt:
       "Tell us which fixtures, tiles or floors need to go, and when your plumber or tiler needs the room.",
   },
+  "/tile-removal": {
+    heading: "Get a quote for your tile removal",
+    prompt:
+      "Tell us which rooms, roughly how many square metres, and what the tiles are laid on. Add a photo of each room if you can.",
+  },
   "/garage-shed-driveway-removal": {
     heading: "Get a quote for your garage, shed or driveway removal",
     prompt:
@@ -177,6 +183,7 @@ export const THANK_YOU_PATHS: Record<string, string> = {
   "/strip-out": "/thank-you-strip-out",
   "/kitchen-demolition": "/thank-you-kitchen-demolition",
   "/bathroom-demolition": "/thank-you-bathroom-demolition",
+  "/tile-removal": "/thank-you-tile-removal",
   "/garage-shed-driveway-removal": "/thank-you-garage-shed-driveway",
   "/rubbish-removal": "/thank-you-rubbish-removal",
 };
@@ -196,6 +203,7 @@ export const LEAD_SOURCES: Record<string, string> = {
   "/strip-out": "Strip-Out Landing Page",
   "/kitchen-demolition": "Kitchen Demolition Landing Page",
   "/bathroom-demolition": "Bathroom Demolition Landing Page",
+  "/tile-removal": "Tile Removal Landing Page",
   "/garage-shed-driveway-removal": "Garage Shed Driveway Landing Page",
   "/rubbish-removal": "Rubbish Removal Landing Page",
   "/contact": "Contact Page",
@@ -215,6 +223,7 @@ export const DEFAULT_SERVICES: Record<string, string[]> = {
   "/strip-out": ["strip-out"],
   "/kitchen-demolition": ["kitchen-demolition"],
   "/bathroom-demolition": ["bathroom-demolition"],
+  "/tile-removal": ["tile-removal"],
   "/rubbish-removal": ["rubbish-removal"],
 };
 

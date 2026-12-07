@@ -124,7 +124,7 @@ const metroPairs: BeforeAfterPair[] = [
     image: `${VICKY}/metro-3053-preview.webp`,
     before: `${VICKY}/metro-3054-preview.webp`,
     after: `${VICKY}/metro-3053-preview.webp`,
-    pages: ["strip-out", "bathroom-demolition"],
+    pages: ["strip-out", "bathroom-demolition", "tile-removal"],
   },
   {
     id: "shopfront",
