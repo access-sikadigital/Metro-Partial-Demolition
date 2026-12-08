@@ -142,8 +142,19 @@ bottom. Total time is about 60–90 minutes.
 - [ ] Clarity shows recordings
 - [ ] Test leads deleted from GHL
 
+## Call conversions (added 8 Dec 2026)
+
+Calls weren't counting in Google Ads: `Phone click` is secondary (a tap, not a call) and there was no call-from-ads or call-from-website action. Set up both:
+
+1. **Calls from ads**: Goals → Conversions → + New → Phone calls → **Calls from ads using call assets**. Name `Calls from ads`, category Phone call lead, call length **60 s**, count **One**, **Primary**. Then add a call asset (0485 080 920, Australia) to every campaign, with call reporting ON.
+2. **Calls from website**: + New → Phone calls → **Calls to a phone number on your website**. Name `Calls from website`, Phone call lead, 60 s, One, **Primary**. Copy the Conversion ID and label.
+3. **GTM**: new tag, type **Google Ads Calls from Website Conversion**, Conversion ID `18572393637`, the label from step 2, phone number `0485 080 920` (exactly as on the site). Trigger: **All Pages**. Publish.
+4. The site code (`src/lib/call-tracking.ts`) keeps the Google forwarding number on every page and tel: link after client-side navigation. Without it, the number reverts to 0485 080 920 after the first page and those calls go untracked.
+5. Account settings → Call reporting: ON.
+
+Forwarding numbers ring through to 0485 080 920, so GHL still logs every call. A call only counts in Ads if the caller saw the forwarding number (came from an ad) and talked for 60 s+.
+
 ## Not included yet (do after launch)
 
-- **Website call tracking with a Google forwarding number** (counts real calls ≥60s from the site, not just taps). This needs Metro's real phone number on the site first. In GTM it's a "Google Ads Calls from Website Conversion" tag with the phone number exactly as displayed.
 - **GHL → Google Ads offline conversions** (Quoted / Won) using the `gclid` and `lead_id` already stored in GHL.
 - **Consent banner.** Not legally required in Australia for this setup. Add one if Metro wants one.
