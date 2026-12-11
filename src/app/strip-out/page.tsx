@@ -1,3 +1,4 @@
+import { ReviewPreview } from "@/components/site/ReviewPreview";
 import type { Metadata } from "next";
 import { StripOutPage } from "@/components/db/StripOutPage";
 import { resolveImages } from "@/lib/pages/images.server";
@@ -18,6 +19,7 @@ export default function Page() {
     <>
       <JsonLd data={faqJsonLd(page.faqs.items)} />
       <StripOutPage content={resolveImages(content)} />
+      <ReviewPreview service="strip-out" />
     </>
   );
 }

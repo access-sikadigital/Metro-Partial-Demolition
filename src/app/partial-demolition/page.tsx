@@ -1,3 +1,4 @@
+import { ReviewPreview } from "@/components/site/ReviewPreview";
 import type { Metadata } from "next";
 import { HouseDemolitionPage } from "@/components/db/HouseDemolitionPage";
 import { resolveImages } from "@/lib/pages/images.server";
@@ -22,6 +23,7 @@ export default function Page() {
     <>
       <JsonLd data={faqJsonLd(page.faqs.items)} />
       <HouseDemolitionPage content={resolveImages(partialDemolitionContent)} />
+      <ReviewPreview service="partial-demolition" />
     </>
   );
 }
