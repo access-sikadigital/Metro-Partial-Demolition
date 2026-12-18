@@ -40,16 +40,17 @@ export const tileRemoval: ServicePageContent = {
         title: "Floor tile removal",
         detail:
           "Tiles lifted and the adhesive or screed taken back to the finish your installer needs. Tell us the rooms and roughly how many square metres.",
+        image: { src: "/images/services/tile-floor.jpg", alt: "" },
       },
       {
         ...rooms,
         title: "Wall tiles and splashbacks",
         detail:
           "Bathroom, laundry and kitchen wall tiles off. Tell us which walls, and whether the vanity, bath or cabinets are coming out too.",
-        image: { src: "/images/services/wall-tile-removal.jpg", alt: "" },
+        image: { src: "/images/services/tile-splashback.jpg", alt: "" },
       },
-      multiRoom,
-      commercial,
+      { ...multiRoom, image: { src: "/images/services/tile-multi-room.jpg", alt: "" } },
+      { ...commercial, image: { src: "/images/services/tile-commercial.jpg", alt: "" } },
     ],
   },
   scope: {

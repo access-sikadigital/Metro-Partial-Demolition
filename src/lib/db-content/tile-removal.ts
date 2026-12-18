@@ -53,6 +53,10 @@ export const tileRemovalContent: StripOutContent = {
       "Waste loaded and taken away",
       "Swept and ready for your tiler or flooring installer",
     ],
+    image: {
+      src: "/images/sections/tile-screed.jpg",
+      alt: "AI illustration: old floor tiles, exposed screed and adhesive, and bare slab ground back",
+    },
   },
 
   reviewsTitle: `${PLACEHOLDER_TRUST.rating} stars from renovations across Melbourne.`,
