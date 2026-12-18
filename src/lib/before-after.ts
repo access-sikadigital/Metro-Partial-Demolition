@@ -175,9 +175,9 @@ const tilePairs: BeforeAfterPair[] = (
   id: `tile-${id}`,
   label,
   note: AI_NOTE,
-  image: `/images/before-after/tile-${id}-after.jpg`,
-  before: `/images/before-after/tile-${id}-before.jpg`,
-  after: `/images/before-after/tile-${id}-after.jpg`,
+  // One side-by-side image, no slider: John's v2 pairs (18 Dec) are empty rooms
+  // shot from slightly different angles, so a drag slider would misalign.
+  image: `/images/before-after/tile-${id}.jpg`,
   pages: ["tile-removal"],
 }));
 
