@@ -161,6 +161,27 @@ const rubbishPairs: BeforeAfterPair[] = (
 }));
 
 /**
+ * Tile removal: AI-generated illustrations made with ChatGPT (John, 18 Dec).
+ * Labelled as AI on every card. Replace with Metro's own tile before/afters
+ * when they arrive.
+ */
+const tilePairs: BeforeAfterPair[] = (
+  [
+    ["bathroom-floor", "Bathroom floor tiles"],
+    ["open-plan", "Open-plan floor tiles"],
+    ["laundry-walls", "Laundry wall tiles"],
+  ] as const
+).map(([id, label]) => ({
+  id: `tile-${id}`,
+  label,
+  note: AI_NOTE,
+  image: `/images/before-after/tile-${id}-after.jpg`,
+  before: `/images/before-after/tile-${id}-before.jpg`,
+  after: `/images/before-after/tile-${id}-after.jpg`,
+  pages: ["tile-removal"],
+}));
+
+/**
  * Only the pairs that match the page's job (John, 26 Nov: before/after must be
  * relevant to the page). The section hides itself when a page has none.
  *
@@ -169,7 +190,7 @@ const rubbishPairs: BeforeAfterPair[] = (
  * renovation-waste pairs for rubbish removal.
  */
 export function beforeAfterFor(page: ServiceSlug): BeforeAfterPair[] {
-  return [...metroPairs, ...rubbishPairs].filter((p) => p.pages.includes(page));
+  return [...metroPairs, ...rubbishPairs, ...tilePairs].filter((p) => p.pages.includes(page));
 }
 
 /** Grid that keeps one, two or three cards centred and large, four in a row. */
