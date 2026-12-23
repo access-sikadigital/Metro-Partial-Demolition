@@ -258,7 +258,7 @@ export const hub = {
   showcase: {
     eyebrow: "Our services",
     title: "What needs to come out?",
-    description: "Three ways we help. Tap through for examples and a free quote.",
+    description: "Four ways we help. Tap through for examples and a free quote.",
   },
   scope: {
     eyebrow: "How we scope it",
@@ -296,7 +296,7 @@ export const hub = {
 };
 
 /**
- * The three main service pages, as the home page presents them. `path` is a
+ * The main service pages, as the home page presents them. `path` is a
  * real route in this app, so the links navigate with no full reload.
  */
 export const servicePages = [
@@ -323,8 +323,19 @@ export const servicePages = [
     image: "/images/services/kitchen-strip-out-card.jpg",
   },
   {
-    path: "/rubbish-removal",
+    path: "/tile-removal",
     n: "03",
+    icon: "trowel",
+    title: "Tile Removal",
+    short: "Tile removal",
+    question: "Old tiles up before the new floor goes down",
+    blurb: "Floor and wall tiles, adhesive and screed lifted and taken away.",
+    linkLabel: "View tile removal",
+    image: "/images/services/tile-floor.jpg",
+  },
+  {
+    path: "/rubbish-removal",
+    n: "04",
     icon: "tipper",
     title: "Rubbish Removal",
     short: "Rubbish removal",

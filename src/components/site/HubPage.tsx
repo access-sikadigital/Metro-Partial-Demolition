@@ -77,7 +77,7 @@ function ServiceShowcase() {
           description={s.description}
         />
 
-        <div className="mt-10 grid gap-5 lg:mt-14 lg:grid-cols-3">
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
           {servicePages.map((p, i) => (
             <Reveal key={p.path} delay={i * 0.07}>
               {/* The whole card is the link; the "button" at its foot is a
