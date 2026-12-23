@@ -19,8 +19,9 @@ export const tileRemoval: ServicePageContent = {
   },
   hero: {
     eyebrow: "Tile removal · Melbourne",
-    titleTop: "Tile removal in Melbourne.",
-    titleRibbon: "Ready for your tiler.",
+    // John (19 Dec): "Ready for your tiler." removed from the headline.
+    titleTop: "Tile removal",
+    titleRibbon: "in Melbourne.",
     sub: "Metro lifts old floor and wall tiles, adhesive and screed, then takes the waste away. Tell us which rooms, roughly how many square metres, and what finish your tiler or flooring installer needs.",
     points: [
       "Floor tiles, any room",
